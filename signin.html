@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'"><link rel="icon" href="assets/icon.png"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sign in · YoungGlobal</title>
+<style>
+@font-face{font-family:M;src:url(assets/manrope-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:M;src:url(assets/manrope-700.woff2) format("woff2");font-weight:700;font-display:swap}
+
+
+*{box-sizing:border-box}body{margin:0;color:#191822;background:#f8f8fc;font:16px/1.5 M,Arial,sans-serif}
+main{width:min(91%,480px);margin:clamp(24px,7vh,88px) auto}header,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+img{width:146px;display:block}article{margin:26px auto 18px;background:white;border-radius:24px;border:1px solid #e3dfef;padding:clamp(22px,5vw,38px)}
+h1{font-size:clamp(33px,7vw,44px);line-height:1.1;letter-spacing:-.055em;margin:10px 0}
+p,small{color:#5e596d;overflow-wrap:anywhere}small,nav,header{font-size:14px}
+button,input,a{font:inherit;color:inherit}button,a{font-weight:bold;cursor:pointer;text-decoration:none}
+button,.big{display:block;width:100%;border-radius:14px;background:white;border:1px solid #d8d5e3;padding:13px 10px;text-align:center;margin-top:10px}
+.big{background:#6d2cea;border:0;color:white;margin:20px 0 10px}.big:hover{background:#4d16ad}
+button:hover{background:#f6f3ff}.kicker{font-size:13px;font-weight:bold;letter-spacing:.07em;text-transform:uppercase;color:#652ebe}
+#order{border-radius:12px;padding:14px 16px;background:#f3efff;margin:18px 0;font-size:14px}
+summary{font-weight:bold;cursor:pointer;padding:14px 0}details{margin-top:18px;border-top:1px solid #dfdce9}
+input{width:100%;border:1px solid #c4bfd1;padding:12px;border-radius:12px;margin-top:6px;letter-spacing:.2em}nav a{color:#5932ac;padding:12px 0}
+</style>
+<main><header><a href="./"><img src="assets/carbon.webp" alt="YoungGlobal"></a><a href="./#plans">Plans ↗</a></header>
+<article><div class="kicker">ASP eInvoicing</div><h1>Demo access</h1><p id="intro">Access your subscription, resume setup and review your invoice tests.</p>
+<div id="order" hidden></div><div id="who" aria-live="polite">Checking your account…</div>
+<a class="big" id="auth" href="portal.html">Open demo portal →</a>
+<small>Preview only. Use fictional details. Closing this tab clears your session.</small>
+</article>
+<nav><a href="./">← Back to YoungGlobal</a><a id="out" hidden href="./?reset">Clear demo</a></nav></main>
+<script src="demo.js"></script><script src="signin.js"></script></html>
